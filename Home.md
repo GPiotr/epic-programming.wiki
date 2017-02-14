@@ -6,7 +6,9 @@
 3. Launch Eclipse (If it was already started relaunch).
 4. Open Java file you want to edit, then right-click on the code and choose "Open With=>Epic Editor".
 ![Open with Epic Editor](https://github.com/GPiotr/epic-programming/blob/master/Instructions/epic_RMB.png)
+
 5. You can change basic settings in "Window=>Preferences=>Epic Preference Page".
+
 ![Epic Preferences Page](https://github.com/GPiotr/epic-programming/blob/master/Instructions/preferences.png)
 
 * **Mute** - You can mute sounds (Default : **false**).
