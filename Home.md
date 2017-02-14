@@ -8,7 +8,9 @@
 
 ![Open with Epic Editor](https://github.com/GPiotr/epic-programming/blob/master/Instructions/epic_RMB.png)
 
-5. You can change basic settings in "Window=>Preferences=>Epic Preference Page".
+
+
+You can change basic settings in "Window=>Preferences=>Epic Preference Page".
 
 ![Epic Preferences Page](https://github.com/GPiotr/epic-programming/blob/master/Instructions/preferences.png)
 
